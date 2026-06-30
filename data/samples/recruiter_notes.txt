@@ -1,0 +1,8 @@
+Candidate: Aarav Mehta
+Headline: Senior backend/data engineer
+Email confirmed as aarav.mehta@example.com. Backup email a.mehta@oldmail.com.
+Phone: +91 98765 43210.
+Has 5.5 years of experience.
+Skills: py, SQL, AWS, Kubernetes, Docker
+Strong on ingestion pipelines, APIs, and cloud deployment.
+LinkedIn: linkedin.com/in/aarav-mehta

@@ -1,0 +1,32 @@
+{
+  "id": "CAND-1001",
+  "full_name": "Aarav Mehta",
+  "emails": ["aarav.mehta@example.com", "a.mehta@oldmail.com"],
+  "phones": ["+91 98765 43210"],
+  "headline": "Backend engineer focused on data platforms",
+  "years_experience": 5.5,
+  "skills": ["Python", "Postgres", "AWS", "Docker"],
+  "links": ["linkedin.com/in/aarav-mehta", "github.com/aaravm"],
+  "location": {
+    "city": "Bangalore",
+    "region": "Karnataka",
+    "country": "IN"
+  },
+  "experience": [
+    {
+      "company": "FinStack Labs",
+      "title": "Senior Backend Engineer",
+      "start": "2022-04",
+      "end": "Present",
+      "summary": "Built data ingestion services and payment reconciliation pipelines."
+    }
+  ],
+  "education": [
+    {
+      "institution": "PES University",
+      "degree": "BTech",
+      "field": "Computer Science",
+      "end_year": 2020
+    }
+  ]
+}

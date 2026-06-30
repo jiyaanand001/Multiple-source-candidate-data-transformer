@@ -1,0 +1,13 @@
+Aarav Mehta
+Senior Backend Engineer
+aarav.mehta@example.com | +91 98765 43210 | github.com/aaravm
+
+Skills: Python, JavaScript, React, PostgreSQL, Docker, AWS
+
+Senior Backend Engineer at FinStack Labs (Apr 2022 - Present)
+Built resilient candidate and payments data pipelines using Python, PostgreSQL, Docker, and AWS.
+
+Backend Engineer at CloudCart (Jan 2020 - Mar 2022)
+Owned APIs and background workers for merchant analytics.
+
+B.Tech in Computer Science, PES University, 2020

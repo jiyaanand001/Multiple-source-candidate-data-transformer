@@ -1,0 +1,285 @@
+{
+  "candidate_id": "CAND-1001",
+  "education": [
+    {
+      "degree": "BTech",
+      "end_year": 2020,
+      "field": "Computer Science",
+      "institution": "PES University"
+    }
+  ],
+  "emails": [
+    "aarav.mehta@example.com",
+    "a.mehta@oldmail.com"
+  ],
+  "experience": [
+    {
+      "company": "CloudCart",
+      "end": "2022-03",
+      "start": "2020-01",
+      "summary": null,
+      "title": "Backend Engineer"
+    },
+    {
+      "company": "FinStack Labs",
+      "end": null,
+      "start": "2022-04",
+      "summary": "Built data ingestion services and payment reconciliation pipelines.",
+      "title": "Senior Backend Engineer"
+    }
+  ],
+  "full_name": "Aarav Mehta",
+  "headline": "Senior Backend Engineer",
+  "links": [
+    {
+      "kind": "github",
+      "url": "https://github.com/aaravm"
+    },
+    {
+      "kind": "linkedin",
+      "url": "https://linkedin.com/in/aarav-mehta"
+    }
+  ],
+  "location": {
+    "city": "Bengaluru",
+    "country": "IN",
+    "region": "Karnataka"
+  },
+  "overall_confidence": 0.88,
+  "phones": [
+    "+919876543210"
+  ],
+  "provenance": [
+    {
+      "field": "candidate_id",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "candidate_id",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "current_company",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "education",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "education",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "emails",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "emails",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "emails",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    },
+    {
+      "field": "emails",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "experience",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "experience",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "full_name",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "full_name",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "full_name",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    },
+    {
+      "field": "full_name",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "headline",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "headline",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "headline",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    },
+    {
+      "field": "headline",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "links",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "links",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    },
+    {
+      "field": "links",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "location",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "location",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "phones",
+      "method": "parsed_csv",
+      "source": "recruiter_export.csv"
+    },
+    {
+      "field": "phones",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "phones",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    },
+    {
+      "field": "phones",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "skills",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "skills",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    },
+    {
+      "field": "skills",
+      "method": "parsed_resume",
+      "source": "resume.txt"
+    },
+    {
+      "field": "years_experience",
+      "method": "parsed_ats_json",
+      "source": "ats_profile.json"
+    },
+    {
+      "field": "years_experience",
+      "method": "parsed_notes",
+      "source": "recruiter_notes.txt"
+    }
+  ],
+  "skills": [
+    {
+      "confidence": 0.96,
+      "name": "AWS",
+      "sources": [
+        "ats_profile.json",
+        "recruiter_notes.txt",
+        "resume.txt"
+      ]
+    },
+    {
+      "confidence": 0.96,
+      "name": "Docker",
+      "sources": [
+        "ats_profile.json",
+        "recruiter_notes.txt",
+        "resume.txt"
+      ]
+    },
+    {
+      "confidence": 0.82,
+      "name": "JavaScript",
+      "sources": [
+        "resume.txt"
+      ]
+    },
+    {
+      "confidence": 0.72,
+      "name": "Kubernetes",
+      "sources": [
+        "recruiter_notes.txt"
+      ]
+    },
+    {
+      "confidence": 0.92,
+      "name": "PostgreSQL",
+      "sources": [
+        "ats_profile.json",
+        "resume.txt"
+      ]
+    },
+    {
+      "confidence": 0.96,
+      "name": "Python",
+      "sources": [
+        "ats_profile.json",
+        "recruiter_notes.txt",
+        "resume.txt"
+      ]
+    },
+    {
+      "confidence": 0.82,
+      "name": "React",
+      "sources": [
+        "resume.txt"
+      ]
+    },
+    {
+      "confidence": 0.72,
+      "name": "SQL",
+      "sources": [
+        "recruiter_notes.txt"
+      ]
+    }
+  ],
+  "years_experience": "5.5"
+}
