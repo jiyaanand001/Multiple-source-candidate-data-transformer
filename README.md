@@ -122,10 +122,4 @@ Confidence is intentionally simple and explainable:
 - Extraction from unstructured text is rule-based and deterministic.
 - The project avoids AI APIs so the same inputs always produce the same outputs.
 
-## Demo Video Talking Points
 
-1. Run the CLI command end to end.
-2. Show the canonical profile and projected profile.
-3. Explain the separation between canonical record and configurable projection.
-4. Explain one conflict example: structured source wins identity ties, but repeated values increase confidence.
-5. Mention one edge case: malformed JSON or missing files do not crash the pipeline.
